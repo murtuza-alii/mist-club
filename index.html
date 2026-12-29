@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=3" />
   </head>
   <body>
     <div class="announcement"><span>THE FIRST DROP IS ALMOST HERE</span><a href="#drop">Help us pick what’s next <span aria-hidden="true">↗</span></a></div>
@@ -33,7 +33,10 @@
         </div>
         <div class="hero-art" aria-label="Illustration of a pocket mist bottle">
           <div class="sun-disc"></div><span class="art-spark spark-one">✳</span><span class="art-spark spark-two">✳</span><span class="art-note">A fresh little<br />reset, anytime.</span>
-          <div class="hero-bottle bottle peach-bottle"><div class="bottle-cap"></div><div class="bottle-face"><span class="bottle-brand">mist<br /><b>/club</b></span><span class="bottle-scent">soft<br />hours</span><span class="bottle-size">pocket mist · 30 ml</span></div></div>
+          <div class="hero-bottle-slot product-media" data-product-media="soft-hours">
+            <img class="product-photo" alt="MIST / CLUB Soft Hours pocket mist" hidden />
+            <div class="hero-bottle bottle peach-bottle product-placeholder"><div class="bottle-cap"></div><div class="bottle-face"><span class="bottle-brand">mist<br /><b>/club</b></span><span class="bottle-scent">soft<br />hours</span><span class="bottle-size">pocket mist · 30 ml</span></div></div>
+          </div>
           <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
           <span class="hero-caption">YOUR NEW EVERYWHERE THING</span>
         </div>
@@ -45,9 +48,9 @@
       <section class="shop-section section-wrap" id="shop">
         <div class="section-heading"><div><p class="eyebrow">A VERY GOOD PLACE TO START</p><h2>Find your <em>feeling.</em></h2></div><a class="text-link" href="#snap">See what makes it different <span>↗</span></a></div>
         <div class="product-grid">
-          <article class="product-card product-pink"><div class="product-visual"><span class="product-tag">THE MOOD LIFTER</span><div class="mini-bottle mini-rose"><i></i><b>mist<br />/club</b><small>soft hours</small></div><span class="visual-stamp">01<br />/ 03</span></div><div class="product-info"><div><h3>Soft Hours</h3><p>peach · rose · a slow exhale</p></div><strong>₹499</strong></div><button class="add-button" data-product="Soft Hours" data-price="499">Add to bag <span>+</span></button></article>
-          <article class="product-card product-yellow"><div class="product-visual"><span class="product-tag">THE LITTLE SPARK</span><div class="mini-bottle mini-lemon"><i></i><b>mist<br />/club</b><small>sun day</small></div><span class="visual-stamp">02<br />/ 03</span></div><div class="product-info"><div><h3>Sun Day</h3><p>citrus · neroli · open windows</p></div><strong>₹499</strong></div><button class="add-button" data-product="Sun Day" data-price="499">Add to bag <span>+</span></button></article>
-          <article class="product-card product-lilac"><div class="product-visual"><span class="product-tag">THE DEEP BREATH</span><div class="mini-bottle mini-lilac"><i></i><b>mist<br />/club</b><small>afterglow</small></div><span class="visual-stamp">03<br />/ 03</span></div><div class="product-info"><div><h3>Afterglow</h3><p>jasmine · musk · stay a while</p></div><strong>₹499</strong></div><button class="add-button" data-product="Afterglow" data-price="499">Add to bag <span>+</span></button></article>
+          <article class="product-card product-pink"><div class="product-visual"><span class="product-tag">THE MOOD LIFTER</span><div class="product-media card-bottle-slot" data-product-media="soft-hours"><img class="product-photo" alt="MIST / CLUB Soft Hours pocket mist" hidden /><div class="mini-bottle mini-rose product-placeholder"><i></i><b>mist<br />/club</b><small>soft hours</small></div></div><span class="visual-stamp">01<br />/ 03</span></div><div class="product-info"><div><h3>Soft Hours</h3><p>peach · rose · a slow exhale</p></div><strong>₹499</strong></div><button class="add-button" data-product="Soft Hours" data-price="499" data-media="soft-hours">Add to bag <span>+</span></button></article>
+          <article class="product-card product-yellow"><div class="product-visual"><span class="product-tag">THE LITTLE SPARK</span><div class="product-media card-bottle-slot" data-product-media="sun-day"><img class="product-photo" alt="MIST / CLUB Sun Day pocket mist" hidden /><div class="mini-bottle mini-lemon product-placeholder"><i></i><b>mist<br />/club</b><small>sun day</small></div></div><span class="visual-stamp">02<br />/ 03</span></div><div class="product-info"><div><h3>Sun Day</h3><p>citrus · neroli · open windows</p></div><strong>₹499</strong></div><button class="add-button" data-product="Sun Day" data-price="499" data-media="sun-day">Add to bag <span>+</span></button></article>
+          <article class="product-card product-lilac"><div class="product-visual"><span class="product-tag">THE DEEP BREATH</span><div class="product-media card-bottle-slot" data-product-media="afterglow"><img class="product-photo" alt="MIST / CLUB Afterglow pocket mist" hidden /><div class="mini-bottle mini-lilac product-placeholder"><i></i><b>mist<br />/club</b><small>afterglow</small></div></div><span class="visual-stamp">03<br />/ 03</span></div><div class="product-info"><div><h3>Afterglow</h3><p>jasmine · musk · stay a while</p></div><strong>₹499</strong></div><button class="add-button" data-product="Afterglow" data-price="499" data-media="afterglow">Add to bag <span>+</span></button></article>
         </div><p class="shop-note">30 ml · a little goes a long way · launch pricing shown</p>
       </section>
 
@@ -55,15 +58,47 @@
         <div class="snap-inner section-wrap">
           <div class="snap-copy"><p class="eyebrow"><span class="eyebrow-dot"></span> FEATURE 01 · SNAP IT ON</p><h2>Your pocket called.<br />It wants a <em>plus-one.</em></h2><p>That little card-shaped bottle? It’s made to tag along. Drag it to the back of the phone and watch it click into place. Then, get first dibs on the first drop.</p><div class="snap-hint"><span class="hint-icon">↗</span><span><b>Give it a go</b><br />Drag the mist onto the phone</span></div><button class="button button-dark" id="waitlist-button">Join the first drop <span>↗</span></button></div>
           <div class="snap-playground" id="snap-playground">
-            <div class="sparkle sparkle-a">✳</div><div class="sparkle sparkle-b">✳</div>
-            <div class="phone" id="phone-target"><div class="phone-camera"></div><div class="phone-screen"><span class="phone-time">9:41</span><div class="phone-widget"><small>YOUR DAY, YOUR WAY</small><b>Make room<br />for a little joy.</b><span>mist/club · anytime</span></div><div class="phone-apps"><i>✿</i><i>◉</i><i>♡</i><i>☼</i></div><div class="phone-dock"><i></i><i></i><i></i><i></i></div></div></div>
-            <button class="draggable-bottle" id="draggable-bottle" aria-label="Drag pocket mist onto phone to join waitlist"><span class="drag-cap"></span><span class="drag-label"><b>mist<br />/club</b><small>soft hours</small></span><span class="drag-text">30 ml · pocket mist</span></button>
-            <span class="snap-callout" id="snap-callout">give it a little <em>click</em> ↗</span><div class="snap-success" id="snap-success" aria-live="polite">CLICK! you’re on the list ✳</div>
+            <div class="snap-top-bar">
+              <span class="snap-top-label" id="snap-top-label">back of phone · magnetic snap zone</span>
+              <div class="snap-success" id="snap-success" aria-live="polite">CLICK! you’re on the list ✳</div>
+            </div>
+            <div class="snap-stage">
+              <div class="sparkle sparkle-a">✳</div><div class="sparkle sparkle-b">✳</div>
+              <div class="phone" id="phone-target" aria-label="Back of a smartphone with a magnetic snap ring">
+                <div class="phone-back">
+                  <div class="phone-camera-module" aria-hidden="true">
+                    <span class="lens lens-top"></span>
+                    <span class="lens lens-bottom"></span>
+                    <span class="lens lens-side"></span>
+                    <span class="cam-flash"></span>
+                    <span class="cam-lidar"></span>
+                  </div>
+                  <div class="phone-magsafe" id="magsafe-target" aria-hidden="true">
+                    <span class="magsafe-ring"></span>
+                    <span class="magsafe-align"></span>
+                    <span class="magsafe-hint">SNAP</span>
+                  </div>
+                  <div class="phone-back-mark" aria-hidden="true">mist<span>/</span>club</div>
+                </div>
+              </div>
+              <button class="draggable-bottle product-media" id="draggable-bottle" data-product-media="soft-hours" aria-label="Drag pocket mist onto the back of the phone to join waitlist">
+                <img class="product-photo" alt="MIST / CLUB Soft Hours pocket mist" hidden />
+                <span class="product-placeholder drag-bottle-visual">
+                  <span class="drag-cap"></span>
+                  <span class="drag-label"><b>mist<br />/club</b><small>soft hours</small></span>
+                  <span class="drag-text">30 ml · pocket mist</span>
+                </span>
+              </button>
+            </div>
+            <div class="snap-bottom-bar">
+              <span class="snap-callout" id="snap-callout">give it a little <em>click</em> ↗</span>
+              <button class="snap-reset" id="snap-reset" type="button" hidden>replay snap ↺</button>
+            </div>
           </div>
         </div>
       </section>
 
-      <section class="details-section section-wrap" id="how"><div class="details-art"><div class="detail-orb"></div><div class="detail-bottle"><span>mist<br /><b>/club</b></span><small>always<br />within reach</small></div><span class="detail-star">✳</span><span class="detail-note">little ritual,<br /><em>big reset.</em></span></div><div class="details-copy"><p class="eyebrow">THE GOOD STUFF, IN YOUR BAG</p><h2>Small enough<br />to <em>go everywhere.</em></h2><p>A pocket-friendly silhouette, a soft cloud of scent, and a cap that stays put. Your new favourite “I’ve got a minute” moment.</p><div class="detail-list"><div><span>01</span><b>Room in every bag</b><small>30 ml of your own little atmosphere.</small></div><div><span>02</span><b>A mist, never a moment</b><small>Freshen up, reset, carry on.</small></div><div><span>03</span><b>Designed to tag along</b><small>Rounded edges. A satisfying little click.</small></div></div><a href="#shop" class="text-link">Pick your pocket pal <span>↗</span></a></div></section>
+      <section class="details-section section-wrap" id="how"><div class="details-art"><div class="detail-orb"></div><div class="product-media detail-bottle-slot" data-product-media="detail"><img class="product-photo" alt="MIST / CLUB pocket mist" hidden /><div class="detail-bottle product-placeholder"><span>mist<br /><b>/club</b></span><small>always<br />within reach</small></div></div><span class="detail-star">✳</span><span class="detail-note">little ritual,<br /><em>big reset.</em></span></div><div class="details-copy"><p class="eyebrow">THE GOOD STUFF, IN YOUR BAG</p><h2>Small enough<br />to <em>go everywhere.</em></h2><p>A pocket-friendly silhouette, a soft cloud of scent, and a cap that stays put. Your new favourite “I’ve got a minute” moment.</p><div class="detail-list"><div><span>01</span><b>Room in every bag</b><small>30 ml of your own little atmosphere.</small></div><div><span>02</span><b>A mist, never a moment</b><small>Freshen up, reset, carry on.</small></div><div><span>03</span><b>Designed to tag along</b><small>Rounded edges. A satisfying little click.</small></div></div><a href="#shop" class="text-link">Pick your pocket pal <span>↗</span></a></div></section>
 
       <section class="drop-section" id="drop"><div class="drop-wrap section-wrap"><div class="drop-heading"><div><p class="eyebrow"><span class="eyebrow-dot"></span> FEATURE 02 · BUILD THE DROP</p><h2>You pick the next<br /><em>main character.</em></h2></div><p>We’re dreaming up the next scent and shade. Cast your vote, then come back for the reveal. This is your little corner of the launch.</p></div><div class="vote-panel"><div class="vote-intro"><span class="vote-mark">✳</span><div><h3>The next little thing</h3><p>What should we make next?</p></div><span class="vote-step">YOUR VOTE · 01 / 01</span></div><form id="vote-form"><fieldset><legend>Pick a scent mood</legend><div class="choice-grid scent-choices"><label class="choice"><input type="radio" name="scent" value="Mango Daydream" required /><span class="choice-swatch swatch-mango">✳</span><span><b>Mango Daydream</b><small>sun-warmed · juicy · golden</small></span><span class="choice-check">✓</span></label><label class="choice"><input type="radio" name="scent" value="Rose Chai" /><span class="choice-swatch swatch-rose">✳</span><span><b>Rose Chai</b><small>soft spice · rosy · cosy</small></span><span class="choice-check">✓</span></label><label class="choice"><input type="radio" name="scent" value="Coconut Coast" /><span class="choice-swatch swatch-coco">✳</span><span><b>Coconut Coast</b><small>creamy · breezy · barefoot</small></span><span class="choice-check">✓</span></label></div></fieldset><fieldset><legend>And a bottle colour?</legend><div class="color-choices"><label><input type="radio" name="color" value="Guava" required /><span class="color-dot color-guava"></span><b>Guava</b></label><label><input type="radio" name="color" value="Mango" /><span class="color-dot color-mango"></span><b>Mango</b></label><label><input type="radio" name="color" value="Lilac" /><span class="color-dot color-lilac"></span><b>Lilac</b></label><label><input type="radio" name="color" value="Matcha" /><span class="color-dot color-matcha"></span><b>Matcha</b></label></div></fieldset><div class="vote-footer"><p id="vote-message" aria-live="polite">Your vote helps shape the first drop.</p><button class="button button-dark" type="submit">Cast my vote <span>↗</span></button></div></form><div class="vote-result" id="vote-result" hidden><span class="result-spark">✳</span><div><b>Your pick is in!</b><p id="result-copy"></p><small>Your vote is saved on this device. Shared launch results are coming soon.</small></div><button type="button" id="edit-vote">Change vote</button></div></div><p class="drop-footnote">No inbox clutter, promise. Just a little note when the winning idea is ready.</p></div></section>
 
@@ -73,6 +108,6 @@
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
     <dialog class="waitlist-dialog" id="waitlist-dialog"><button class="dialog-close" id="dialog-close" aria-label="Close">×</button><span class="dialog-spark">✳</span><p class="eyebrow">YOU’RE RIGHT ON TIME</p><h2>First drop.<br /><em>First dibs.</em></h2><p>Leave your email and we’ll save you a spot for the first MIST / CLUB drop in India.</p><form id="waitlist-form"><label for="waitlist-email">Your email</label><input id="waitlist-email" type="email" placeholder="you@somewhere.com" required /><button class="button button-dark">Save my spot <span>↗</span></button><small id="waitlist-message">Just launch notes, nothing extra.</small></form></dialog>
     <aside class="cart-panel" id="cart-panel" aria-label="Shopping bag" aria-hidden="true"><div class="cart-head"><h2>Your bag <span id="cart-count-label">(0)</span></h2><button id="cart-close" aria-label="Close bag">×</button></div><div class="cart-items" id="cart-items"><p class="empty-cart">Your bag is taking a little breather.</p></div><div class="cart-bottom"><div><span>Subtotal</span><b id="cart-subtotal">₹0</b></div><button class="button button-dark" id="checkout-button">Continue to checkout <span>↗</span></button><small>Launch preview · Checkout opens at launch</small></div></aside><div class="cart-scrim" id="cart-scrim"></div>
-    <script src="app.js"></script>
+    <script src="app.js?v=2"></script>
   </body>
 </html>
